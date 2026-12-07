@@ -1,0 +1,13 @@
+{
+    "name": "valentinafebyola/perpustakaan",
+    "description": "Proyek Perpustakaan Pertemuan 7 - Trait, Namespace, Composer PSR-4, dan Git (Valentina Febyola Kurniawaty - 24.24.033026)",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2"
+    }
+}
